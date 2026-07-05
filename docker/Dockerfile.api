@@ -1,0 +1,16 @@
+FROM python:3.10-slim
+
+WORKDIR /app
+
+# Copy requirements and install
+COPY api/requirements.txt requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy directories
+COPY models /app/models
+COPY api /app/api
+
+EXPOSE 5000
+
+ENV FLASK_APP=api/app.py
+CMD ["gunicorn", "--bind", "0.0.0.0:5000", "api.app:app"]

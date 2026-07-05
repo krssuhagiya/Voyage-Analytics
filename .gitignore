@@ -1,0 +1,58 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.venv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# MLflow tracking and artifacts
+mlruns/
+mlruns.db
+
+# Large dataset files (CSV, Parquet, etc.)
+*.csv
+*.parquet
+*.jsonl
+# Excluding specific configuration/metadata files from CSV wildcard if needed
+# !config.csv
+
+# Serialized ML Models (Pickles, Joblib, etc.)
+*.pkl
+*.joblib
+*.h5
+*.pb
+*.onnx
+
+# Local environment files (API keys, secrets)
+.env
+.env.*
+secret.key
+
+# Project build/distribution directories
+build/
+dist/
+*.egg-info/
